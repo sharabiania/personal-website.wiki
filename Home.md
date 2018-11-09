@@ -1,1 +1,1 @@
-Welcome to the blogs wiki!
+Does it really have to have the `home` page?

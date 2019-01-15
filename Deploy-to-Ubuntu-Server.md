@@ -4,6 +4,9 @@
 
 or using `rsync`:
 - Upload: `rsync -rtv -e 'ssh -p [port]' [path-to-folder] [root@server]:[path-on-server]`
+- Tips: 
+    - add `--dry-run` to see what will be transferred.
+    - add `--progress` to see the progress.
 
 # Install NodeJS Latest Version (10.x)
 - `curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -`
